@@ -97,16 +97,6 @@ php artisan serve
 
 ---
 
-## Default Login
-
-| Email               | Password | Role  |
-|---------------------|----------|-------|
-| admin@helpdesk.com  | password | Admin |
-| agent1@helpdesk.com | password | Agent |
-| john@helpdesk.com   | password | User  |
-
----
-
 ## Note
 
 This project represents what I was able to build within the constraints
